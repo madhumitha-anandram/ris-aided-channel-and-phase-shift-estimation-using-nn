@@ -14,7 +14,7 @@
 ---
 
 ## Project Structure
-AIML_elementplacement/
+
 
 - MainSimulationV5GPU.m              -> MAIN simulation script (use this first)
 - code1_all_2x2_positions_(1).m     -> Exhaustive placement analysis
@@ -26,8 +26,7 @@ AIML_elementplacement/
 - compute_nmse.m                    -> NMSE calculation
 - dynamic_element_selection.m       -> Selection logic
 - get_active_indices.m              -> Index mapping
-- checkpoints/                      -> Saved neural network models
-- figures/                          -> Output results
+
 
 ---
 
